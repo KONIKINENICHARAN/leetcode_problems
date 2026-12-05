@@ -11,6 +11,7 @@
 | [0056-merge-intervals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0057-insert-interval/) | Medium |
 | [0063-unique-paths-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0063-unique-paths-ii/) | Medium |
+| [0078-subsets](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0078-subsets/) | Medium |
 | [0134-gas-station](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0134-gas-station/) | Medium |
 | [0136-single-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0137-single-number-ii/) | Medium |
@@ -502,6 +503,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0191-number-of-1-bits/) | Easy |
@@ -535,6 +537,7 @@
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0022-generate-parentheses/) | Medium |
+| [0078-subsets](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0078-subsets/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [2708-maximum-strength-of-a-group](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2708-maximum-strength-of-a-group/) | Medium |
 ## Monotonic Stack
