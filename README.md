@@ -231,6 +231,7 @@
 | [3138-minimum-length-of-anagram-concatenation](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3138-minimum-length-of-anagram-concatenation/) | Medium |
 | [3163-string-compression-iii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3163-string-compression-iii/) | Medium |
 | [3499-maximize-active-section-with-trade-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Recursion
@@ -256,6 +257,7 @@
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2120-execution-of-all-suffix-instructions-staying-in-a-grid/) | Medium |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -480,6 +482,7 @@
 | [1944-number-of-visible-people-in-a-queue](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
 | [3523-make-array-non-decreasing](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3523-make-array-non-decreasing/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3676-count-bowl-subarrays](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3676-count-bowl-subarrays/) | Medium |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 ## Counting
