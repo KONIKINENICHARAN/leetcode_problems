@@ -34,7 +34,7 @@ public:
             j=k;
         }
         int i1=0,cnt=0;
-        map<int,int>freq;
+        unordered_map<int,int>freq;
         while(i1<hamsters.size()){
             if(hamsters[i1]=='H'){
                 if(i1-1>=0&&freq.count(i1-1)){
