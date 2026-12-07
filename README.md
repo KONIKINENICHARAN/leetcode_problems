@@ -87,6 +87,7 @@
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2332-the-latest-time-to-catch-a-bus/) | Medium |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2358-maximum-number-of-groups-entering-a-competition/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2587-rearrange-array-to-maximize-prefix-score/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2614-prime-in-diagonal/) | Easy |
@@ -371,6 +372,7 @@
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2165-smallest-value-of-the-rearranged-number/) | Medium |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2358-maximum-number-of-groups-entering-a-competition/) | Medium |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2523-closest-prime-numbers-in-range](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2614-prime-in-diagonal/) | Easy |
@@ -568,6 +570,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2523-closest-prime-numbers-in-range](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2614-prime-in-diagonal/) | Easy |
