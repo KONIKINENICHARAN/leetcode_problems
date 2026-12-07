@@ -623,10 +623,12 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0100-same-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0100-same-tree/) | Easy |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -673,4 +675,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 <!---LeetCode Topics End-->
