@@ -625,12 +625,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0100-same-tree/) | Easy |
+| [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0100-same-tree/) | Easy |
+| [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -685,5 +687,10 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
 <!---LeetCode Topics End-->
