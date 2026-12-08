@@ -12,6 +12,7 @@
 | [0057-insert-interval](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0057-insert-interval/) | Medium |
 | [0063-unique-paths-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0063-unique-paths-ii/) | Medium |
 | [0078-subsets](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0078-subsets/) | Medium |
+| [0130-surrounded-regions](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0134-gas-station](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0134-gas-station/) | Medium |
 | [0136-single-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0137-single-number-ii/) | Medium |
@@ -182,6 +183,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0063-unique-paths-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0063-unique-paths-ii/) | Medium |
+| [0130-surrounded-regions](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0289-game-of-life](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0289-game-of-life/) | Medium |
 | [0498-diagonal-traverse](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0498-diagonal-traverse/) | Medium |
 | [0867-transpose-matrix](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0867-transpose-matrix/) | Easy |
@@ -628,6 +630,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0100-same-tree/) | Easy |
+| [0130-surrounded-regions](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -636,6 +639,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0100-same-tree/) | Easy |
+| [0130-surrounded-regions](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -688,6 +692,7 @@
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0130-surrounded-regions/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
