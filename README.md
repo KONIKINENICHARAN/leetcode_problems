@@ -87,6 +87,7 @@
 | [2256-minimum-average-difference](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2256-minimum-average-difference/) | Medium |
 | [2271-maximum-white-tiles-covered-by-a-carpet](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2271-maximum-white-tiles-covered-by-a-carpet/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2332-the-latest-time-to-catch-a-bus/) | Medium |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2358-maximum-number-of-groups-entering-a-competition/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
@@ -267,6 +268,7 @@
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1706-where-will-the-ball-fall](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1706-where-will-the-ball-fall/) | Medium |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2120-execution-of-all-suffix-instructions-staying-in-a-grid/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -298,6 +300,7 @@
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1942-the-number-of-the-smallest-unoccupied-chair/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2170-minimum-operations-to-make-the-array-alternating](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2170-minimum-operations-to-make-the-array-alternating/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2615-sum-of-distances](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2615-sum-of-distances/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
