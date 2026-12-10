@@ -115,6 +115,7 @@
 | [3523-make-array-non-decreasing](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3546-equal-sum-grid-partition-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3584-maximum-product-of-first-and-last-elements-of-a-subsequence/) | Medium |
+| [3639-minimum-time-to-activate-string](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3639-minimum-time-to-activate-string/) | Medium |
 | [3676-count-bowl-subarrays](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3676-count-bowl-subarrays/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -358,6 +359,7 @@
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2358-maximum-number-of-groups-entering-a-competition/) | Medium |
 | [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2817-minimum-absolute-difference-between-elements-with-constraint/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
+| [3639-minimum-time-to-activate-string](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3639-minimum-time-to-activate-string/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
