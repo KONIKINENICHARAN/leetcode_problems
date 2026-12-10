@@ -1,8 +1,8 @@
 class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        map<int,int>freq;
-        map<int,int>fre;
+        unordered_map<int,int>freq;
+        unordered_map<int,int>fre;
         for(int i=0;i<nums.size();i++){
             freq[nums[i]]++;
             fre[nums[i]]=i;
