@@ -4,7 +4,7 @@ public:
         vector<int>A(mat.size(),mat[0].size());
         vector<int>B(mat[0].size(),mat.size());
         int k=0;
-        map<int,vector<int>>freq;
+        unordered_map<int,vector<int>>freq;
         for(int i=0;i<mat.size();i++){
             for(int j=0;j<mat[i].size();j++){
                 freq[mat[i][j]].push_back(i);
