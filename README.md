@@ -743,5 +743,6 @@
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0177-nth-highest-salary](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0177-nth-highest-salary/) | Medium |
 | [0178-rank-scores](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0178-rank-scores/) | Medium |
 <!---LeetCode Topics End-->
