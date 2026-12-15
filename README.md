@@ -740,4 +740,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0178-rank-scores](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0178-rank-scores/) | Medium |
 <!---LeetCode Topics End-->
