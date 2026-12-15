@@ -114,6 +114,7 @@
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3424-minimum-cost-to-make-arrays-identical/) | Medium |
 | [3457-eat-pizzas](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3457-eat-pizzas/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
+| [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 | [3523-make-array-non-decreasing](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3546-equal-sum-grid-partition-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3584-maximum-product-of-first-and-last-elements-of-a-subsequence/) | Medium |
@@ -314,6 +315,7 @@
 | [3138-minimum-length-of-anagram-concatenation](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3138-minimum-length-of-anagram-concatenation/) | Medium |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
+| [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3731-find-missing-elements/) | Easy |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
@@ -365,6 +367,7 @@
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2358-maximum-number-of-groups-entering-a-competition/) | Medium |
 | [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2817-minimum-absolute-difference-between-elements-with-constraint/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
+| [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 | [3639-minimum-time-to-activate-string](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3639-minimum-time-to-activate-string/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -598,6 +601,7 @@
 | ------- | ------- |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1418-display-table-of-food-orders-in-a-restaurant/) | Medium |
 | [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2817-minimum-absolute-difference-between-elements-with-constraint/) | Medium |
+| [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -608,6 +612,7 @@
 | ------- | ------- |
 | [0155-min-stack](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0155-min-stack/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -727,4 +732,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 <!---LeetCode Topics End-->
