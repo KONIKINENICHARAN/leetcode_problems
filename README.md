@@ -77,6 +77,7 @@
 | [1962-remove-stones-to-minimize-the-total](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2064-minimized-maximum-of-products-distributed-to-any-store/) | Medium |
@@ -201,6 +202,7 @@
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1706-where-will-the-ball-fall](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1706-where-will-the-ball-fall/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2614-prime-in-diagonal/) | Easy |
 | [2661-first-completely-painted-row-or-column](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2661-first-completely-painted-row-or-column/) | Medium |
@@ -654,6 +656,7 @@
 | [0200-number-of-islands](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Breadth-First Search
@@ -664,6 +667,7 @@
 | [0200-number-of-islands](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
