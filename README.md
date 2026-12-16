@@ -4,6 +4,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0001-two-sum/) | Easy |
 | [0045-jump-game-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0045-jump-game-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0053-maximum-subarray/) | Medium |
@@ -281,6 +282,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0001-two-sum/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0049-group-anagrams](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0049-group-anagrams/) | Medium |
 | [0268-missing-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0268-missing-number/) | Easy |
