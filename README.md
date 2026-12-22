@@ -184,6 +184,7 @@
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3424-minimum-cost-to-make-arrays-identical/) | Medium |
 | [3457-eat-pizzas](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3457-eat-pizzas/) | Medium |
 | [3523-make-array-non-decreasing](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3523-make-array-non-decreasing/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3776-minimum-moves-to-balance-circular-array/) | Medium |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3810-minimum-operations-to-reach-target-array/) | Medium |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3919-minimum-cost-to-move-between-indices/) | Medium |
@@ -250,6 +251,7 @@
 | [3138-minimum-length-of-anagram-concatenation](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3138-minimum-length-of-anagram-concatenation/) | Medium |
 | [3163-string-compression-iii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3163-string-compression-iii/) | Medium |
 | [3499-maximize-active-section-with-trade-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -320,6 +322,7 @@
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3731-find-missing-elements/) | Easy |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
@@ -480,6 +483,7 @@
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3424-minimum-cost-to-make-arrays-identical/) | Medium |
 | [3457-eat-pizzas](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3457-eat-pizzas/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3731-find-missing-elements/) | Easy |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3776-minimum-moves-to-balance-circular-array/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -526,6 +530,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3039-apply-operations-to-make-string-empty](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3039-apply-operations-to-make-string-empty/) | Medium |
 | [3138-minimum-length-of-anagram-concatenation](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3138-minimum-length-of-anagram-concatenation/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
 ## Bit Manipulation
