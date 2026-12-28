@@ -133,6 +133,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3919-minimum-cost-to-move-between-indices/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4062-transform-array-using-pair-operations](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/4062-transform-array-using-pair-operations/) | Medium |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
@@ -350,6 +351,7 @@
 | [3546-equal-sum-grid-partition-i](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3919-minimum-cost-to-move-between-indices/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
