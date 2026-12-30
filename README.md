@@ -393,6 +393,7 @@
 | [0509-fibonacci-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0539-minimum-time-difference](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0539-minimum-time-difference/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0789-escape-the-ghosts](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0789-escape-the-ghosts/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0991-broken-calculator](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0991-broken-calculator/) | Medium |
@@ -549,6 +550,7 @@
 | [0231-power-of-two](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0338-counting-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1177-can-make-palindrome-from-substring](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1177-can-make-palindrome-from-substring/) | Medium |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
@@ -669,6 +671,7 @@
 | [0200-number-of-islands](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -680,6 +683,7 @@
 | [0200-number-of-islands](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Binary Tree
