@@ -743,6 +743,7 @@
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0210-course-schedule-ii/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
