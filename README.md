@@ -502,6 +502,7 @@
 | [1338-reduce-array-size-to-the-half](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1488-avoid-flood-in-the-city](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1488-avoid-flood-in-the-city/) | Medium |
+| [1845-seat-reservation-manager](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1845-seat-reservation-manager/) | Medium |
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1942-the-number-of-the-smallest-unoccupied-chair/) | Medium |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2233-maximum-product-after-k-increments](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/2233-maximum-product-after-k-increments/) | Medium |
@@ -629,6 +630,7 @@
 | ------- | ------- |
 | [0155-min-stack](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/0155-min-stack/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1845-seat-reservation-manager](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/1845-seat-reservation-manager/) | Medium |
 | [3508-implement-router](https://github.com/KONIKINENICHARAN/leetcode_problems/tree/main/3508-implement-router/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
